@@ -1,0 +1,243 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SlideSpark Studio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:linear-gradient(120deg,#f093fb,#f5576c);
+  color:#333;
+}
+
+/* HEADER */
+header{
+  text-align:center;
+  padding:90px 20px;
+  background:linear-gradient(to right,#667eea,#764ba2);
+  color:white;
+}
+
+header h1{
+  font-size:3rem;
+}
+
+header p{
+  margin-top:10px;
+  font-size:1.2rem;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 30px;
+  background:white;
+  color:#764ba2;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  background:white;
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  padding:15px;
+  z-index:10;
+}
+
+nav a{
+  text-decoration:none;
+  color:#764ba2;
+  font-weight:bold;
+}
+
+/* SECTIONS */
+.section{
+  width:80%;
+  margin:50px auto;
+  background:white;
+  padding:35px;
+  border-radius:18px;
+  animation:fadeUp 0.8s ease;
+}
+
+.section h2{
+  margin-bottom:15px;
+}
+
+ul li{
+  margin:8px 0;
+}
+
+/* FACELESS SECTION */
+.faceless{
+  background:linear-gradient(135deg,#1f4037,#99f2c8);
+  color:white;
+}
+
+/* FORM */
+input, textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+button{
+  border:none;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#333;
+  color:white;
+}
+
+.note{
+  font-size:0.9rem;
+  margin-top:10px;
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(30px);}
+  to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head><meta name="description" content="SlideSpark Studio creates presentations and faceless videos for students and projects.">
+
+
+<body>
+
+<header>
+  <h1>🎨 SlideSpark Studio</h1>
+  <p>Presentations & Faceless Videos Made Simple</p>
+  <a href="#order" class="btn">Get Started</a>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#presentations">Presentations</a>
+  <a href="#faceless">Faceless Videos</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#order">Order</a>
+</nav>
+
+<section id="about" class="section">
+  <h2>About</h2>
+  <p>
+    I create colourful, clean and professional presentations and faceless videos
+    for students, school projects, and online content.
+  </p>
+</section>
+
+<section id="presentations" class="section">
+  <h2>📊 Presentation Services</h2>
+  <ul>
+    <li>School & college presentations</li>
+    <li>Project & topic slides</li>
+    <li>Custom themes and animations</li>
+  </ul>
+</section>
+
+<section id="faceless" class="section faceless">
+  <h2>🎥 Faceless Videos</h2>
+  <p>
+    High-quality videos created using slides, text animation, icons and music.
+    No camera. No face.
+  </p>
+  <ul>
+    <li>Explainer videos</li>
+    <li>Slides → Video</li>
+    <li>YouTube Shorts & Reels</li>
+    <li>Educational videos</li>
+  </ul>
+</section>
+
+<section id="pricing" class="section">
+  <h2>💰 Pricing</h2>
+
+  <p><b>Presentations</b></p>
+  <ul>
+    <li>5–7 slides: ₹299</li>
+    <li>8–12 slides: ₹499</li>
+    <li>Premium design: ₹799+</li>
+  </ul>
+
+  <p><b>Faceless Videos</b></p>
+  <ul>
+    <li>30–60 sec: ₹599–₹799</li>
+    <li>1–2 min: ₹899–₹999</li>
+  </ul>
+
+  <p class="note">✔ 50% advance • ✔ Remaining after preview</p>
+</section>
+
+<section id="order" class="section">
+  <h2>📝 Request a Project</h2>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Tell me what you need (topic, slides/video, deadline)" required></textarea>
+    <button class="btn">Send Request</button>
+  </form>
+
+  <p class="note">
+    Price will be confirmed after reviewing your request.<br>
+    Payment via UPI or cash (details shared privately).
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 SlideSpark Studio</p>
+</footer>
+
+<script>
+alert("Welcome to SlideSpark Studio 🎉");
+</script>
+
+</body>
+</html>
+  I’m always trying to improve my work.  
+    If you’ve used my service, feel free to share your feedback.
+  </p>
+
+  <div class="feedback-box">
+    <p>⭐️⭐️⭐️⭐️⭐️</p>
+    <p><b>Student Client</b></p>
+    <p>“The presentation was clean, colourful, and easy to understand.”</p>
+  </div>
+
+  <div class="feedback-box">
+    <p>⭐️⭐️⭐️⭐️</p>
+    <p><b>Project Client</b></p>
+    <p>“Delivered on time and explained everything clearly.”</p>
+  </div>
+
+  <p class="note">
+    Want to leave feedback?  
+    Message me after your project is done 😊
+  </p>
+</section>
